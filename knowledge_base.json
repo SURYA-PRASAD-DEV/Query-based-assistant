@@ -1,0 +1,212 @@
+[
+    {
+        "id": "kb001",
+        "question": "What is Python?",
+        "answer": "Python is a high-level, interpreted programming language known for its readability and versatility. It supports multiple programming paradigms including procedural, object-oriented, and functional programming.",
+        "category": "programming",
+        "tags": ["python", "programming language", "interpreted", "high-level"]
+    },
+    {
+        "id": "kb002",
+        "question": "What is machine learning?",
+        "answer": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves.",
+        "category": "ai",
+        "tags": ["machine learning", "AI", "algorithms", "data science"]
+    },
+    {
+        "id": "kb003",
+        "question": "What is a REST API?",
+        "answer": "A REST API (Representational State Transfer Application Programming Interface) is an architectural style for designing networked applications. It uses HTTP methods like GET, POST, PUT, and DELETE to perform CRUD operations on resources identified by URIs.",
+        "category": "web",
+        "tags": ["REST", "API", "HTTP", "web services"]
+    },
+    {
+        "id": "kb004",
+        "question": "What is Docker?",
+        "answer": "Docker is a platform for developing, shipping, and running applications inside lightweight, portable containers. Containers package an application with all its dependencies, ensuring consistent behavior across different environments.",
+        "category": "devops",
+        "tags": ["docker", "containers", "devops", "deployment"]
+    },
+    {
+        "id": "kb005",
+        "question": "What is SQL?",
+        "answer": "SQL (Structured Query Language) is a domain-specific language used for managing and querying relational databases. It allows users to create, read, update, and delete data, as well as define and modify database schemas.",
+        "category": "database",
+        "tags": ["SQL", "database", "relational", "query language"]
+    },
+    {
+        "id": "kb006",
+        "question": "What is Git?",
+        "answer": "Git is a distributed version control system that tracks changes in source code during software development. It allows multiple developers to work on a project simultaneously, supports branching and merging, and maintains a complete history of all changes.",
+        "category": "devops",
+        "tags": ["git", "version control", "source code", "collaboration"]
+    },
+    {
+        "id": "kb007",
+        "question": "What is deep learning?",
+        "answer": "Deep learning is a subset of machine learning that uses artificial neural networks with multiple layers (deep neural networks) to model complex patterns in data. It excels at tasks like image recognition, natural language processing, and speech recognition.",
+        "category": "ai",
+        "tags": ["deep learning", "neural networks", "AI", "machine learning"]
+    },
+    {
+        "id": "kb008",
+        "question": "What is cloud computing?",
+        "answer": "Cloud computing is the delivery of computing services including servers, storage, databases, networking, software, and analytics over the internet. Major providers include AWS, Azure, and Google Cloud Platform.",
+        "category": "infrastructure",
+        "tags": ["cloud", "AWS", "Azure", "GCP", "infrastructure"]
+    },
+    {
+        "id": "kb009",
+        "question": "What is an operating system?",
+        "answer": "An operating system (OS) is system software that manages computer hardware and software resources, providing common services for application programs. Examples include Windows, macOS, and Linux.",
+        "category": "systems",
+        "tags": ["operating system", "OS", "Windows", "Linux", "macOS"]
+    },
+    {
+        "id": "kb010",
+        "question": "What is cybersecurity?",
+        "answer": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. It encompasses technologies, processes, and practices designed to protect data, devices, and networks from unauthorized access or damage.",
+        "category": "security",
+        "tags": ["cybersecurity", "security", "protection", "threats"]
+    },
+    {
+        "id": "kb011",
+        "question": "What is JavaScript?",
+        "answer": "JavaScript is a lightweight, interpreted programming language primarily used for creating interactive and dynamic content on web pages. It runs in the browser and, with Node.js, can also run on servers.",
+        "category": "programming",
+        "tags": ["javascript", "web", "programming language", "frontend"]
+    },
+    {
+        "id": "kb012",
+        "question": "What is data science?",
+        "answer": "Data science is an interdisciplinary field that uses scientific methods, algorithms, and systems to extract knowledge and insights from structured and unstructured data. It combines statistics, mathematics, and computer science.",
+        "category": "data",
+        "tags": ["data science", "statistics", "analytics", "big data"]
+    },
+    {
+        "id": "kb013",
+        "question": "What is an algorithm?",
+        "answer": "An algorithm is a step-by-step procedure or set of rules for solving a specific problem or accomplishing a task. In computing, algorithms are fundamental to all aspects of software development, from sorting data to machine learning.",
+        "category": "computer science",
+        "tags": ["algorithm", "computer science", "problem solving", "computation"]
+    },
+    {
+        "id": "kb014",
+        "question": "What is blockchain?",
+        "answer": "Blockchain is a distributed, decentralized ledger technology that records transactions across multiple computers. Each block contains a cryptographic hash of the previous block, forming an immutable chain that ensures data integrity.",
+        "category": "technology",
+        "tags": ["blockchain", "distributed ledger", "cryptocurrency", "decentralized"]
+    },
+    {
+        "id": "kb015",
+        "question": "What is agile methodology?",
+        "answer": "Agile is an iterative approach to software development and project management that delivers work in small increments called sprints. It emphasizes collaboration, customer feedback, and rapid adaptation to change.",
+        "category": "methodology",
+        "tags": ["agile", "scrum", "sprint", "project management"]
+    },
+    {
+        "id": "kb016",
+        "question": "What is natural language processing?",
+        "answer": "Natural Language Processing (NLP) is a branch of AI that deals with the interaction between computers and human language. It enables machines to read, understand, and generate human language, powering applications like chatbots, translation, and sentiment analysis.",
+        "category": "ai",
+        "tags": ["NLP", "natural language processing", "AI", "text analysis"]
+    },
+    {
+        "id": "kb017",
+        "question": "What is a neural network?",
+        "answer": "A neural network is a computing system inspired by biological neural networks in the brain. It consists of interconnected nodes (neurons) organized in layers that process information and learn patterns from training data.",
+        "category": "ai",
+        "tags": ["neural network", "deep learning", "AI", "neurons"]
+    },
+    {
+        "id": "kb018",
+        "question": "What is Kubernetes?",
+        "answer": "Kubernetes is an open-source container orchestration platform that automates the deployment, scaling, and management of containerized applications. It groups containers into logical units for easy management and discovery.",
+        "category": "devops",
+        "tags": ["kubernetes", "container orchestration", "devops", "k8s"]
+    },
+    {
+        "id": "kb019",
+        "question": "What is a database index?",
+        "answer": "A database index is a data structure that improves the speed of data retrieval operations on a database table. It works like a book index, allowing the database engine to find data without scanning every row in a table.",
+        "category": "database",
+        "tags": ["database", "index", "performance", "query optimization"]
+    },
+    {
+        "id": "kb020",
+        "question": "What is TCP/IP?",
+        "answer": "TCP/IP (Transmission Control Protocol/Internet Protocol) is the fundamental communication protocol suite of the internet. TCP handles reliable data delivery while IP handles addressing and routing of packets between networks.",
+        "category": "networking",
+        "tags": ["TCP/IP", "networking", "protocol", "internet"]
+    },
+    {
+        "id": "kb021",
+        "question": "What is object-oriented programming?",
+        "answer": "Object-oriented programming (OOP) is a programming paradigm based on the concept of objects, which contain data (attributes) and code (methods). Key principles include encapsulation, inheritance, polymorphism, and abstraction.",
+        "category": "programming",
+        "tags": ["OOP", "object-oriented", "classes", "inheritance"]
+    },
+    {
+        "id": "kb022",
+        "question": "What is virtualization?",
+        "answer": "Virtualization is the technology that creates virtual versions of physical hardware, operating systems, storage devices, or network resources. It allows multiple virtual machines to run on a single physical machine, improving resource utilization.",
+        "category": "infrastructure",
+        "tags": ["virtualization", "virtual machine", "hypervisor", "VM"]
+    },
+    {
+        "id": "kb023",
+        "question": "What is CI/CD?",
+        "answer": "CI/CD (Continuous Integration/Continuous Deployment) is a software development practice where code changes are automatically built, tested, and deployed. CI merges code frequently, while CD automates the release process to production.",
+        "category": "devops",
+        "tags": ["CI/CD", "continuous integration", "continuous deployment", "automation"]
+    },
+    {
+        "id": "kb024",
+        "question": "What is encryption?",
+        "answer": "Encryption is the process of converting plaintext data into an unreadable format (ciphertext) using an algorithm and a key. Only authorized parties with the correct decryption key can convert it back to the original data.",
+        "category": "security",
+        "tags": ["encryption", "cryptography", "security", "ciphertext"]
+    },
+    {
+        "id": "kb025",
+        "question": "What is microservices architecture?",
+        "answer": "Microservices architecture is a software design approach where an application is built as a collection of small, independently deployable services. Each service runs its own process, communicates via APIs, and can be developed and scaled independently.",
+        "category": "architecture",
+        "tags": ["microservices", "architecture", "distributed systems", "services"]
+    },
+    {
+        "id": "kb026",
+        "question": "What is transfer learning?",
+        "answer": "Transfer learning is a machine learning technique where a model trained on one task is reused as the starting point for a model on a different but related task. It significantly reduces training time and the amount of data needed.",
+        "category": "ai",
+        "tags": ["transfer learning", "machine learning", "pre-trained models", "fine-tuning"]
+    },
+    {
+        "id": "kb027",
+        "question": "What is a compiler?",
+        "answer": "A compiler is a program that translates source code written in a high-level programming language into machine code or an intermediate form that can be executed by a computer. Examples include GCC for C/C++ and javac for Java.",
+        "category": "computer science",
+        "tags": ["compiler", "programming", "machine code", "translation"]
+    },
+    {
+        "id": "kb028",
+        "question": "What is NoSQL?",
+        "answer": "NoSQL databases are non-relational database systems designed for large-scale data storage and real-time web applications. Types include document stores (MongoDB), key-value stores (Redis), column-family stores (Cassandra), and graph databases (Neo4j).",
+        "category": "database",
+        "tags": ["NoSQL", "database", "MongoDB", "non-relational"]
+    },
+    {
+        "id": "kb029",
+        "question": "What is computer vision?",
+        "answer": "Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection.",
+        "category": "ai",
+        "tags": ["computer vision", "image recognition", "AI", "visual data"]
+    },
+    {
+        "id": "kb030",
+        "question": "What is DevOps?",
+        "answer": "DevOps is a set of practices that combines software development (Dev) and IT operations (Ops) to shorten the development lifecycle while delivering features, fixes, and updates frequently and reliably. It emphasizes automation, monitoring, and collaboration.",
+        "category": "methodology",
+        "tags": ["DevOps", "automation", "operations", "development"]
+    }
+]

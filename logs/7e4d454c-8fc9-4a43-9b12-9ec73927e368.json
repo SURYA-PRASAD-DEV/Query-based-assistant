@@ -1,0 +1,148 @@
+{
+  "run_id": "7e4d454c-8fc9-4a43-9b12-9ec73927e368",
+  "seed": 42,
+  "query": "what is  generative ai",
+  "scenario": "what is  generative ai",
+  "parameters": {
+    "top_k": 3,
+    "similarity_threshold": 0.05,
+    "max_steps": 20,
+    "tool_timeout": 10
+  },
+  "agent_name": "KBQueryAgent",
+  "state_transitions": [
+    {
+      "timestamp": 1774581487.9328756,
+      "previous_state": "IDLE",
+      "event": "user_query",
+      "next_state": "QUERY_RECEIVED"
+    },
+    {
+      "timestamp": 1774581487.9328756,
+      "previous_state": "QUERY_RECEIVED",
+      "event": "begin_search",
+      "next_state": "SEARCHING"
+    },
+    {
+      "timestamp": 1774581487.9359283,
+      "previous_state": "SEARCHING",
+      "event": "search_completed",
+      "next_state": "RANKING"
+    },
+    {
+      "timestamp": 1774581487.9359283,
+      "previous_state": "RANKING",
+      "event": "answer_found",
+      "next_state": "ANSWER_READY"
+    },
+    {
+      "timestamp": 1774581487.9359283,
+      "previous_state": "ANSWER_READY",
+      "event": "answer_delivered",
+      "next_state": "COMPLETED"
+    }
+  ],
+  "tool_calls": [
+    {
+      "timestamp": 1774581487.9359283,
+      "tool_name": "search_knowledge_base",
+      "input_data": {
+        "query": "what is  generative ai",
+        "top_k": 3,
+        "threshold": 0.05,
+        "kb_path": "C:\\Users\\vaish\\OneDrive\\Desktop\\chiac 2 project\\knowledge_base.json"
+      },
+      "output_data": {
+        "results": [
+          {
+            "id": "kb029",
+            "question": "What is computer vision?",
+            "answer": "Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection.",
+            "score": 0.23864,
+            "category": "ai",
+            "tags": [
+              "computer vision",
+              "image recognition",
+              "AI",
+              "visual data"
+            ]
+          },
+          {
+            "id": "kb016",
+            "question": "What is natural language processing?",
+            "answer": "Natural Language Processing (NLP) is a branch of AI that deals with the interaction between computers and human language. It enables machines to read, understand, and generate human language, powering applications like chatbots, translation, and sentiment analysis.",
+            "score": 0.201521,
+            "category": "ai",
+            "tags": [
+              "NLP",
+              "natural language processing",
+              "AI",
+              "text analysis"
+            ]
+          },
+          {
+            "id": "kb002",
+            "question": "What is machine learning?",
+            "answer": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves.",
+            "score": 0.15041,
+            "category": "ai",
+            "tags": [
+              "machine learning",
+              "AI",
+              "algorithms",
+              "data science"
+            ]
+          }
+        ],
+        "total_candidates": 30,
+        "query": "what is  generative ai",
+        "elapsed_ms": 0.36
+      },
+      "elapsed_ms": 3.35,
+      "success": true,
+      "error": null
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": 1774581487.9328756,
+      "role": "user",
+      "content": "what is  generative ai"
+    },
+    {
+      "timestamp": 1774581487.9328756,
+      "role": "agent",
+      "content": "Received query: 'what is  generative ai'. Starting search\u2026"
+    },
+    {
+      "timestamp": 1774581487.9328756,
+      "role": "agent",
+      "content": "Searching knowledge base (top_k=3)\u2026"
+    },
+    {
+      "timestamp": 1774581487.9359283,
+      "role": "agent",
+      "content": "Search returned 3 candidates. Ranking\u2026"
+    },
+    {
+      "timestamp": 1774581487.9359283,
+      "role": "agent",
+      "content": "Best match (score=0.2386): What is computer vision?"
+    },
+    {
+      "timestamp": 1774581487.9359283,
+      "role": "agent",
+      "content": "Answer: Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection."
+    }
+  ],
+  "final_answer": "Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection.",
+  "metrics": {
+    "total_candidates": 30,
+    "results_returned": 3,
+    "top_score": 0.23864,
+    "search_elapsed_ms": 0.36,
+    "answer_found": true
+  },
+  "start_time": 1774581487.9328756,
+  "end_time": 1774581487.9359283
+}

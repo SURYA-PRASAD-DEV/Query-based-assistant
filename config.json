@@ -1,0 +1,9 @@
+{
+    "max_steps_per_run": 20,
+    "tool_timeout_seconds": 10,
+    "top_k_results": 3,
+    "similarity_threshold": 0.05,
+    "seed": 42,
+    "knowledge_base_path": "knowledge_base.json",
+    "log_dir": "logs"
+}
