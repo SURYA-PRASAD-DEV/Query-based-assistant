@@ -1,0 +1,103 @@
+{
+  "run_id": "b9b3b7f2-58ae-4aec-bcc4-3215a75b37b4",
+  "seed": 42,
+  "query": "what is a human",
+  "scenario": "what is a human",
+  "parameters": {
+    "top_k": 10,
+    "similarity_threshold": 1.0,
+    "max_steps": 20,
+    "tool_timeout": 10
+  },
+  "agent_name": "KBQueryAgent",
+  "state_transitions": [
+    {
+      "timestamp": 1780594929.3255842,
+      "previous_state": "IDLE",
+      "event": "user_query",
+      "next_state": "QUERY_RECEIVED"
+    },
+    {
+      "timestamp": 1780594929.3255842,
+      "previous_state": "QUERY_RECEIVED",
+      "event": "begin_search",
+      "next_state": "SEARCHING"
+    },
+    {
+      "timestamp": 1780594929.3265831,
+      "previous_state": "SEARCHING",
+      "event": "search_completed",
+      "next_state": "RANKING"
+    },
+    {
+      "timestamp": 1780594929.3265831,
+      "previous_state": "RANKING",
+      "event": "no_match",
+      "next_state": "NO_RESULT"
+    },
+    {
+      "timestamp": 1780594929.3265831,
+      "previous_state": "NO_RESULT",
+      "event": "run_finished",
+      "next_state": "COMPLETED"
+    }
+  ],
+  "tool_calls": [
+    {
+      "timestamp": 1780594929.3265831,
+      "tool_name": "search_knowledge_base",
+      "input_data": {
+        "query": "what is a human",
+        "top_k": 10,
+        "threshold": 1.0,
+        "kb_path": "C:\\Users\\dhana\\OneDrive\\Desktop\\intern_2nd_project\\knowledge_base_query_assistant\\knowledge_base.json"
+      },
+      "output_data": {
+        "results": [],
+        "total_candidates": 30,
+        "query": "what is a human",
+        "elapsed_ms": 0.24
+      },
+      "elapsed_ms": 0.78,
+      "success": true,
+      "error": null
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": 1780594929.3255842,
+      "role": "user",
+      "content": "what is a human"
+    },
+    {
+      "timestamp": 1780594929.3255842,
+      "role": "agent",
+      "content": "Received query: 'what is a human'. Starting search\u2026"
+    },
+    {
+      "timestamp": 1780594929.3255842,
+      "role": "agent",
+      "content": "Searching knowledge base (top_k=10)\u2026"
+    },
+    {
+      "timestamp": 1780594929.3265831,
+      "role": "agent",
+      "content": "Search returned 0 candidates. Ranking\u2026"
+    },
+    {
+      "timestamp": 1780594929.3265831,
+      "role": "agent",
+      "content": "No matching entries found in the knowledge base."
+    }
+  ],
+  "final_answer": null,
+  "metrics": {
+    "total_candidates": 30,
+    "results_returned": 0,
+    "top_score": 0.0,
+    "search_elapsed_ms": 0.24,
+    "answer_found": false
+  },
+  "start_time": 1780594929.3255842,
+  "end_time": 1780594929.3265831
+}

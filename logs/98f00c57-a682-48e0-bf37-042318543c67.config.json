@@ -1,0 +1,11 @@
+{
+  "run_id": "98f00c57-a682-48e0-bf37-042318543c67",
+  "seed": 42,
+  "scenario": "computer",
+  "parameters": {
+    "top_k": 10,
+    "similarity_threshold": 1.0,
+    "max_steps": 20,
+    "tool_timeout": 10
+  }
+}

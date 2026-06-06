@@ -1,0 +1,122 @@
+{
+  "run_id": "56f0de21-d25c-4ac0-9fd0-5005ac21574c",
+  "seed": 42,
+  "query": "computer",
+  "scenario": "computer",
+  "parameters": {
+    "top_k": 2,
+    "similarity_threshold": 0.16,
+    "max_steps": 20,
+    "tool_timeout": 10
+  },
+  "agent_name": "KBQueryAgent",
+  "state_transitions": [
+    {
+      "timestamp": 1780594954.3305883,
+      "previous_state": "IDLE",
+      "event": "user_query",
+      "next_state": "QUERY_RECEIVED"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "previous_state": "QUERY_RECEIVED",
+      "event": "begin_search",
+      "next_state": "SEARCHING"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "previous_state": "SEARCHING",
+      "event": "search_completed",
+      "next_state": "RANKING"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "previous_state": "RANKING",
+      "event": "answer_found",
+      "next_state": "ANSWER_READY"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "previous_state": "ANSWER_READY",
+      "event": "answer_delivered",
+      "next_state": "COMPLETED"
+    }
+  ],
+  "tool_calls": [
+    {
+      "timestamp": 1780594954.3305883,
+      "tool_name": "search_knowledge_base",
+      "input_data": {
+        "query": "computer",
+        "top_k": 2,
+        "threshold": 0.16,
+        "kb_path": "C:\\Users\\dhana\\OneDrive\\Desktop\\intern_2nd_project\\knowledge_base_query_assistant\\knowledge_base.json"
+      },
+      "output_data": {
+        "results": [
+          {
+            "id": "kb029",
+            "question": "What is computer vision?",
+            "answer": "Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection.",
+            "score": 0.334202,
+            "category": "ai",
+            "tags": [
+              "computer vision",
+              "image recognition",
+              "AI",
+              "visual data"
+            ]
+          }
+        ],
+        "total_candidates": 30,
+        "query": "computer",
+        "elapsed_ms": 0.1
+      },
+      "elapsed_ms": 0.38,
+      "success": true,
+      "error": null
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": 1780594954.3305883,
+      "role": "user",
+      "content": "computer"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "role": "agent",
+      "content": "Received query: 'computer'. Starting search\u2026"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "role": "agent",
+      "content": "Searching knowledge base (top_k=2)\u2026"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "role": "agent",
+      "content": "Search returned 1 candidates. Ranking\u2026"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "role": "agent",
+      "content": "Best match (score=0.3342): What is computer vision?"
+    },
+    {
+      "timestamp": 1780594954.3305883,
+      "role": "agent",
+      "content": "Answer: Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection."
+    }
+  ],
+  "final_answer": "Computer vision is a field of AI that enables computers to interpret and understand visual information from images and videos. Applications include facial recognition, autonomous vehicles, medical imaging, and object detection.",
+  "metrics": {
+    "total_candidates": 30,
+    "results_returned": 1,
+    "top_score": 0.334202,
+    "search_elapsed_ms": 0.1,
+    "answer_found": true
+  },
+  "start_time": 1780594954.3305883,
+  "end_time": 1780594954.3305883
+}

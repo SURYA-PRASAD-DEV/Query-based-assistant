@@ -1,0 +1,148 @@
+{
+  "run_id": "929f9b80-73c4-4f8a-b1c9-a1c0719a20f0",
+  "seed": 42,
+  "query": "what is a machine",
+  "scenario": "what is a machine",
+  "parameters": {
+    "top_k": 3,
+    "similarity_threshold": 0.05,
+    "max_steps": 20,
+    "tool_timeout": 10
+  },
+  "agent_name": "KBQueryAgent",
+  "state_transitions": [
+    {
+      "timestamp": 1774628387.4987504,
+      "previous_state": "IDLE",
+      "event": "user_query",
+      "next_state": "QUERY_RECEIVED"
+    },
+    {
+      "timestamp": 1774628387.4987504,
+      "previous_state": "QUERY_RECEIVED",
+      "event": "begin_search",
+      "next_state": "SEARCHING"
+    },
+    {
+      "timestamp": 1774628387.5047503,
+      "previous_state": "SEARCHING",
+      "event": "search_completed",
+      "next_state": "RANKING"
+    },
+    {
+      "timestamp": 1774628387.5047503,
+      "previous_state": "RANKING",
+      "event": "answer_found",
+      "next_state": "ANSWER_READY"
+    },
+    {
+      "timestamp": 1774628387.5047503,
+      "previous_state": "ANSWER_READY",
+      "event": "answer_delivered",
+      "next_state": "COMPLETED"
+    }
+  ],
+  "tool_calls": [
+    {
+      "timestamp": 1774628387.5047503,
+      "tool_name": "search_knowledge_base",
+      "input_data": {
+        "query": "what is a machine",
+        "top_k": 3,
+        "threshold": 0.05,
+        "kb_path": "C:\\Users\\dhana\\OneDrive\\Desktop\\intern_2nd_project\\knowledge_base_query_assistant\\knowledge_base.json"
+      },
+      "output_data": {
+        "results": [
+          {
+            "id": "kb002",
+            "question": "What is machine learning?",
+            "answer": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves.",
+            "score": 0.334209,
+            "category": "ai",
+            "tags": [
+              "machine learning",
+              "AI",
+              "algorithms",
+              "data science"
+            ]
+          },
+          {
+            "id": "kb027",
+            "question": "What is a compiler?",
+            "answer": "A compiler is a program that translates source code written in a high-level programming language into machine code or an intermediate form that can be executed by a computer. Examples include GCC for C/C++ and javac for Java.",
+            "score": 0.301597,
+            "category": "computer science",
+            "tags": [
+              "compiler",
+              "programming",
+              "machine code",
+              "translation"
+            ]
+          },
+          {
+            "id": "kb026",
+            "question": "What is transfer learning?",
+            "answer": "Transfer learning is a machine learning technique where a model trained on one task is reused as the starting point for a model on a different but related task. It significantly reduces training time and the amount of data needed.",
+            "score": 0.262447,
+            "category": "ai",
+            "tags": [
+              "transfer learning",
+              "machine learning",
+              "pre-trained models",
+              "fine-tuning"
+            ]
+          }
+        ],
+        "total_candidates": 30,
+        "query": "what is a machine",
+        "elapsed_ms": 4.45
+      },
+      "elapsed_ms": 6.21,
+      "success": true,
+      "error": null
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": 1774628387.4987504,
+      "role": "user",
+      "content": "what is a machine"
+    },
+    {
+      "timestamp": 1774628387.4987504,
+      "role": "agent",
+      "content": "Received query: 'what is a machine'. Starting search\u2026"
+    },
+    {
+      "timestamp": 1774628387.4987504,
+      "role": "agent",
+      "content": "Searching knowledge base (top_k=3)\u2026"
+    },
+    {
+      "timestamp": 1774628387.5047503,
+      "role": "agent",
+      "content": "Search returned 3 candidates. Ranking\u2026"
+    },
+    {
+      "timestamp": 1774628387.5047503,
+      "role": "agent",
+      "content": "Best match (score=0.3342): What is machine learning?"
+    },
+    {
+      "timestamp": 1774628387.5047503,
+      "role": "agent",
+      "content": "Answer: Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves."
+    }
+  ],
+  "final_answer": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves.",
+  "metrics": {
+    "total_candidates": 30,
+    "results_returned": 3,
+    "top_score": 0.334209,
+    "search_elapsed_ms": 4.45,
+    "answer_found": true
+  },
+  "start_time": 1774628387.4987504,
+  "end_time": 1774628387.5047503
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "b9b3b7f2-58ae-4aec-bcc4-3215a75b37b4",
+  "seed": 42,
+  "scenario": "what is a human",
+  "parameters": {
+    "top_k": 10,
+    "similarity_threshold": 1.0,
+    "max_steps": 20,
+    "tool_timeout": 10
+  }
+}

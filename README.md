@@ -4,12 +4,13 @@
 
 ## Overview
 
-An agentic application (not a chatbot) that:
+This project implements a knowledge base query assistant that:
 
-- Accepts natural-language queries
-- Searches a **JSON knowledge base** (30 entries) using a **TF-IDF ranking tool**
-- Returns the best matching answer through an **explicit state machine**
-- Provides full **observability** into state transitions, tool calls, and metrics
+- Accepts natural-language user queries
+- Searches a curated **JSON knowledge base** using a **TF-IDF ranking engine**
+- Returns the best matching answer through an **explicit agent state machine**
+- Logs runs with full **observability** into states, tool usage, and metrics
+- Includes a Streamlit UI for interaction, results, and evaluation
 
 ## Architecture
 
